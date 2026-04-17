@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JalVimana Shuttle Service</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <section class="logo-card">
+      <img class="logo" src="images/jalvimana_logo.png" alt="JalVimana logo" />
+    </section>
+
+    <section class="top-row">
+      <div class="hello-box">Hello Ram</div>
+      <div class="fp-box">
+        <span class="fp-label">FP No.</span>
+        <span class="fp-number">12345678</span>
+      </div>
+    </section>
+
+    <section class="booking-box">
+      <span class="date-label">Present Date and Time :</span>
+      <span class="date-value" id="currentDateTime"></span>
+    </section>
+
+     
+      <button class="trip-type" id="tripTypeSelect" style="width: 112px; height: 18px;">
+        <span class="test-label">Trip Type</span>
+        <span class="test-value" style="width: 52px; height: 18px;">One Way <img class="dropdown-icon" src="images/fe_drop-down.svg" alt="dropdown" /></span>
+      </button>
+
+
+    <section class="trip-box">
+      <button class="trip-pill" id="tripTypeSelect">
+        <span class="pill-label">Trip Type</span>
+        <span class="pill-value">One Way <img class="dropdown-icon" src="images/fe_drop-down.svg" alt="dropdown" /></span>
+      </button>
+      <button class="trip-pill" id="departDate">
+        <span class="pill-label">Depart</span>
+        <span class="pill-value">15 Apr 2026 <img class="dropdown-icon" src="images/fe_drop-down.svg" alt="dropdown" /></span>
+      </button>
+      
+    </section>
+
+    <section class="route-list">
+      <button class="route-card active">
+        <div class="route-text">Gateway of India</div>
+        <span class="swap-circle"><img src="images/arrowswapvertical.svg" alt="swap" /></span>
+        <div class="route-text">Mandwa Alibag</div>
+      </button>
+      <button class="route-card">
+        <div class="route-text">Gateway of India</div>
+        <span class="swap-circle"><img src="images/arrowswapvertical.svg" alt="swap" /></span>
+        <div class="route-text">Belapur Jetty</div>
+      </button>
+      <button class="route-card">
+        <div class="route-text">Belapur Jetty</div>
+        <span class="swap-circle"><img src="images/arrowswapvertical.svg" alt="swap" /></span>
+        <div class="route-text">Mandwa Alibag</div>
+      </button>
+    </section>
+
+    <section class="nav-buttons">
+      <button class="nav-button">Terms Of Service</button>
+      <button class="nav-button">FAQ</button>
+      <button class="nav-button">Safety Protocols</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
